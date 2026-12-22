@@ -566,6 +566,14 @@ samples:
     description: Generates an anchor image and fans it out to video models; every artifact goes to B2 with a manifest.
     architectures: [generation-output-provenance]
 
+  - id: flux-generated-image-storage
+    name: FLUX Generated Image Storage
+    url: https://github.com/backblaze-b2-samples/flux-generated-image-storage
+    group: workflow
+    summary: Keeps FLUX.1-generated images findable as they age, with per-user manifests and auditable erase
+    description: Generates with FLUX.1 [schnell] on one GPU, writes every output with a per-user manifest line, ages outputs to an archive prefix, serves either tier through short-lived presigned links, and erases a user's outputs completely with an audit record.
+    architectures: [generation-output-provenance]
+
   - id: image-generation-prompt-flow
     name: Image Generation Prompt Flow
     url: https://github.com/backblaze-b2-samples/image-generation-prompt-flow

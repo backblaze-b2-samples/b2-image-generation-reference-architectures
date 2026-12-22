@@ -51,6 +51,7 @@ Canonical Backblaze product documentation: https://www.backblaze.com/docs/cloud-
 - [AI Headshot Studio](https://github.com/backblaze-b2-samples/ai-headshot-studio): Likeness LoRA from selfies with presigned-only access and per-subject purge.
 - [Genblaze multi-provider sample](https://github.com/backblaze-labs/genblaze-gen-media-multi-provider-sample): Multi-provider pipeline with run-scoped prefixes and lifecycle suggestions.
 - [Genblaze x GMICloud pipeline](https://github.com/backblaze-labs/genblaze-gmicloud-pipeline): Anchor image fanned out to video models with manifests on B2.
+- [FLUX Generated Image Storage](https://github.com/backblaze-b2-samples/flux-generated-image-storage): Keeps FLUX.1-generated images findable as they age, with per-user manifests and auditable erase.
 - [Image Generation Prompt Flow](https://github.com/backblaze-b2-samples/image-generation-prompt-flow): Provider comparison app with image bytes on B2 and prompt history in SQLite.
 - [AI Moodboard Generator](https://github.com/backblaze-b2-samples/ai-moodboard-generator): Generated pins with sha256 sidecars delivered by presigned or CDN URLs.
 - [AI Product Photo Studio](https://github.com/backblaze-b2-samples/ai-product-photo-studio): Presigned reference handoff to image edits with per-run manifests.
